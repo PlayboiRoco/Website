@@ -1,0 +1,453 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #00744d; /* Teal background */
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background: #ffffff;
+    padding: 15px 40px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #1d3f82;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1d3f82;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #00cfc8;
+}
+
+.search-box {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    background: #083c35; /* Dark teal */
+    color: white;
+}
+
+.hero-left {
+    width: 50%;
+}
+
+.hero-right img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+/* BUTTONS */
+.btn-outline,
+.btn-dark {
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #00cfc8;
+    color: #00cfc8;
+    margin-right: 10px;
+}
+
+.btn-outline:hover {
+    background: #00cfc8;
+    color: #083c35;
+}
+
+.btn-dark {
+    background: #1d3f82;
+    color: white;
+    border: none;
+}
+
+.btn-dark:hover {
+    background: #00cfc8;
+    color: #083c35;
+}
+
+/* PROFILE CARD */
+.profile-card {
+    margin: 30px;
+    padding: 20px;
+    background: #083c35;
+    border: 2px solid #00cfc8;
+    color: white;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.profile-info {
+    flex: 1;
+    margin-left: 20px;
+}
+
+/* PROJECTS */
+.projects {
+    padding: 40px;
+    background: #2a8c7c;
+    text-align: center;
+}
+
+.projects h2 {
+    color: #ffd700;
+}
+
+.project-buttons {
+    margin: 20px 0;
+}
+
+.project-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #083c35;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    width: 270px;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* TESTIMONIALS */
+#testimonials {
+    background: #004c4c;
+    padding: 40px;
+    text-align: center;
+}
+
+.testimonial {
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.testimonial img {
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+blockquote {
+    background: #083c35;
+    padding: 20px;
+    border-left: 5px solid #ffd700;
+    border-radius: 6px;
+    display: inline-block;
+    text-align: left;
+}
+
+/* SKILLS */
+#skills {
+    background: #02836d;
+    padding: 40px;
+    text-align: center;
+}
+
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background: #083c35;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    width: 180px;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+}
+
+.skill-card img {
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* ABOUT ME */
+.about-me {
+    background: #02836d;
+    padding: 60px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+}
+
+.about-me h2 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.about-me p {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    line-height: 1.8;
+}
+
+.about-me button {
+    margin-top: 20px;
+}
+
+/* UPDATES */
+#updates {
+    background: #2a8c7c;
+    padding: 40px;
+    text-align: center;
+}
+
+#updates h2 {
+    color: hsl(44, 100%, 50%);
+    margin-bottom: 20px;
+}
+
+.updates-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.update-card {
+    background: #083c35;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.update-card:hover {
+    transform: translateY(-5px);
+}
+
+.update-card img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.update-card h3 {
+    color: #ffd700;
+    margin-bottom: 5px;
+}
+
+.update-card small {
+    display: block;
+    margin-top: 5px;
+    font-style: italic;
+    color: #ccc;
+}
+
+.update-tags {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #00cfc8;
+}
+
+/* CONTACT */
+#contact {
+    background: #083c35;
+    padding: 40px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+}
+
+form input, form textarea {
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+form button {
+    background: #ffd700;
+    color: #083c35;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+form button:hover {
+    background: #ffcc00;
+}
+
+/* Footer Container */
+footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 40px 20px 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Typography */
+footer h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+footer {
+
+    background: #0a2a4f; /* Dark blue */
+
+    color: #fff;
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+}
+
+
+
+footer a {
+
+    color: #ffffff; /* Gold accent for links */
+
+    text-decoration: none;
+
+}
+
+
+
+footer a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+
+.footer-content h3 {
+
+    margin: 0 0 10px;
+
+    font-size: 1.2rem;
+
+    color: #ffffff;
+
+}
+
+
+
+.footer-content p {
+
+    margin: 5px 0;
+
+}
+
+
+
+.social-links {
+
+    margin: 15px 0;
+
+}
+
+
+
+.social-links a {
+
+    margin: 0 10px;
+
+    display: inline-block;
+
+}
+
+
+
+.footer-copy {
+
+    margin-top: 15px;
+
+    font-size: 0.9rem;
+
+    color: #ccc;
+
+}
+
